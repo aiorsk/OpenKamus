@@ -1,5 +1,7 @@
 # OpenKamus
 
+## PROJECT IS ON HOLD
+
 Alat pembelajaran bahasa *open-source* berbasis alur belajar, *flashcard*, dan pembahasan yang dibuat oleh pengguna untuk pengguna lainnya. Bebas dimodifikasi dan diperluas.
 
 > **Status:** Tahap awal (MVP / pengembangan aktif). Fokus awal dimulai dari bahasa Jepang, dengan struktur data yang dirancang agar mudah dikembangkan ke bahasa lain.
